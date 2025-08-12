@@ -1,0 +1,33 @@
+* {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.botao {
+    background-color: #ba4e2f;
+    border: none;
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0, 2);
+    border-radius: 0.2rem;
+    color: #fff;
+    padding: 1rem 2rem;
+    transition: background-color 0.5s;
+}
+
+.botao:hover {
+    background-color: #833621;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    max-width: 300px;
+}
+
+.formulario-img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.formulario img {
+    width: 100px;
+}
